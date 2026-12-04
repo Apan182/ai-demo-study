@@ -1,0 +1,5 @@
+# 忽略 .env 文件,不要上传到 GitHub，保护密钥；
+.env
+__pycache__/
+*.pyc
+#`__pycache__/`、`*.pyc`：是 Python 运行自动生成的缓存垃圾文件，没必要上传。
